@@ -43,6 +43,7 @@ Sl. No|Functions
 |1.|It should be able to carry anything kept on it|
 |2.|It should be able to balance itself when the surface is inclined|
 
-
+# Problem definition
+Design a self balancing robot,which is able to balance objects kept on it.It should be portable and able to balance on inclined surfaces and also on rough,smooth or bumpy surfaces.Machine should balance at least half its own weight,should not be less than a foot tall.The budget to build should not exceed Rs.4000.The machine should detect the obstacles and avoid them. 
 
 
