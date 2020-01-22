@@ -14,12 +14,13 @@ Sl No.|Question|Answer|Objective/Function/Constraint
 |8.|How tall should it be?|It should be less than a foot tall|Constraint
 |9.|How much should it cost?|It should cost below Rs.4000|Constraint
 
-# 1.4 Identifying Constraints
-Sl. No|Constraints
-|----|--------------------------------------------------------------------------------------------------|
-|1.|It should be able to balance at least half its own weight|
-|2.|It should be less than a foot tall|
-|3.|It should cost below Rs.4000|
+# 1.2 Basic survey and requirements
+Observation from surveys|Requirements
+|-------|--------------------------|
+|Weight of the machine|It should be easy to carry|
+|Material to be used|Materials to be used should be of light weight|
+|Cost|Machine should be built with minimum budget|
+|Height of the machine|It should under 1.5 feet|
 
 # 1.3 Identifying Client's Objectives
 Sl. No|Objectives
@@ -28,6 +29,13 @@ Sl. No|Objectives
 |2.|The Machine should be semi-automatic|
 |3.|All the members of the team and the guide should be able to access it|
 |4.|It should be able to detect and avoid obstacles|
+
+# 1.4 Identifying Constraints
+Sl. No|Constraints
+|----|--------------------------------------------------------------------------------------------------|
+|1.|It should be able to balance at least half its own weight|
+|2.|It should be less than a foot tall|
+|3.|It should cost below Rs.4000|
 
 # 1.5 Identifying Functions
 Sl. No|Functions
