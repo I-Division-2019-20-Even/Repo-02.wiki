@@ -38,3 +38,16 @@ A two wheel self-balancing robot is an important kind of mobile robots. Balancin
 
 [DIY self balancing robot 2](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
 
+
+MATERIALS REQUIRED
+* Arduino UNO - 1Nos
+* Geared DC motors – 2Nos
+* L298N Motor Driver Module - 2Nos
+* MPU6050 Gryo Sensor
+* HC-05 Bluetooth module - 1Nos
+* A pair of wheels
+* 7.4V Li-ion Battery - 1Nos
+* Connecting wires
+* 3D Printed Body
+* Some nuts and bolts
+
