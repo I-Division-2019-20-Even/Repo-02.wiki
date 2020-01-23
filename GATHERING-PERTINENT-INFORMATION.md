@@ -40,6 +40,8 @@ A two wheel self-balancing robot is an important kind of mobile robots. Balancin
 
 ### What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
+The reason behind to build ths Self-Balancing Bot is because it is fast, accurate, simple to use, well designed, self-efficient, attractive and super-cool. They can even be used as vehicles by humans. The current day short distance usage vehicles can be substituted by them.
+
 MATERIALS REQUIRED
 * Arduino UNO - 1Nos
 * Geared DC motors – 2Nos
