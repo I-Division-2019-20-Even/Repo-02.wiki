@@ -30,5 +30,11 @@ In addition to above scenario, the proposed platform can also be effectively use
 
 A two wheel self-balancing robot is an important kind of mobile robots. Balancing robots means the capability of the robot to balance on its two wheels without falling. The inverted pendulum system, unlike many other control systems is naturally unstable. Therefore, the system has to be controlled to reach stability in this unstable state. A twowheeled balancing robot is simply an inverted pendulum system which stands upright on two wheels.
 
+### DIY PROJECTS
 
+![SELF BALANCING ROBOT](https://circuitdigest.com/sites/default/files/projectimage_mic/DIY-Self-Balancing-Robot-using-Arduino.jpg)
+
+[DIY self balancing robot](https://circuitdigest.com/microcontroller-projects/arduino-based-self-balancing-robot)
+
+[DIY self balancing robot 2](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
 
