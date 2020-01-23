@@ -82,3 +82,30 @@ Materials Required:-
 7.3D Printed Body
 
 8.nuts and bolts
+### 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+[self balancing robot](https://www.amazon.in/dp/B07MXZYWVP/ref=cm_sw_r_cp_apa_i_Y8BkEbBZCZMQP)
+![model of self balancing robot](https://images-na.ssl-images-amazon.com/images/I/71NWRXppFGL._SL1000_.jpg)
+
+Local market places :
+
+1.Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+
+2.Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+
+3.Sunil electronics : Durgadbail
+
+Online market places:
+
+1.Amazon India
+
+2.Flipkart
+
+3.Bangood
+
+4.Robokart
+
+5. ThinkRobotics India 
+
+6. Electrobot 2-Wheel Self-Balancing Upright Car Robot Kit for Arduino UNO R3, MPU6050 Accelerometer Gyroscope Sensor + TB6612 Motor Driver with Example code & PDF Tutorial CD https://www.amazon.in/dp/B07MXZYWVP/ref=cm_sw_r_cp_apa_i_Y8BkEbBZCZMQP
+
+ 7.https://dl.flipkart.com/dl/sainsmart-instabots-srat-2-wheel-self-balancing-upright-rover-car-robot-kit-v2-compatible-arduino-joystick/p/itmepybebakxrfvs?pid=ETYEPYBECBJC9KWX&cmpid=product.share.pp
