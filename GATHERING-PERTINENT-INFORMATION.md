@@ -1,4 +1,3 @@
-# GATHERING PERTINENT INFORMATION
 
 ## Sources of information
 ### YOUTUBE
@@ -42,15 +41,44 @@ A two wheel self-balancing robot is an important kind of mobile robots. Balancin
 
 The reason behind to build ths Self-Balancing Bot is because it is fast, accurate, simple to use, well designed, self-efficient, attractive and super-cool. They can even be used as vehicles by humans. The current day short distance usage vehicles can be substituted by them.
 
-MATERIALS REQUIRED
-* Arduino UNO - 1Nos
-* Geared DC motors – 2Nos
-* L298N Motor Driver Module - 2Nos
-* MPU6050 Gryo Sensor
-* HC-05 Bluetooth module - 1Nos
-* A pair of wheels
-* 7.4V Li-ion Battery - 1Nos
-* Connecting wires
-* 3D Printed Body
-* Some nuts and bolts
+![components](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSBKYU9gxnqf2qrssDo5xuYj-7Xel_ocN60SI6qNaj06Zz5TYOK)
 
+
+###  4.What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
+
+SL no|Components/parts used|Mechanism/principle identified|links
+|------|-----------------|-----------------------------|------------------------------------------------|
+|1.| Arduino UNO - 1Nos|Arduino is an open source micro controller which can be programmed to perform specific function|[arduino uno](https://www.watelectronics.com/arduino-uno-board-tutorial-and-its-applications/)|
+|2.|Geared DC motors – 2Nos|A gear motor is a specific type of electrical motor that is designed to produce high torque while maintaining a low horsepower, or low speed, motor output.|[geared DC motors](https://www.doityourself.com/stry/how-a-gear-motor-works)|
+|3.|L298N Motor Driver Module - 2Nos|It can control 2 DC motors simultaneously up to 2 amps each or one stepper motor. We can control the speed using PWM and also its rotational direction of the motors.This module is ideal for building robots|[L298N motor driver module](https://www.homemade-circuits.com/l298n-dc-motor-driver-module-explained/)|
+|4.|MPU6050 Gryo Sensor| used to detect the position and orientation of any device.|[MPU6050 MOTOR DRIVER MODULE](https://circuitdigest.com/microcontroller-projects/mpu6050-gyro-sensor-interfacing-with-arduino/)|
+|5.|HC-05 Bluetooth module - 1Nos|designed for transparent wireless serial connection setup. Its communication is via serial communication which makes a simple way to interface with controller or PC. HC-05 Bluetooth module provides switching mode between master and slave mode which suggests it ready to use neither receiving nor transmitting data.|[HC-05 bluetooth module](https://nevonexpress.com/HC05-Bluetooth-Transceiver-Module-with-TTL-Outputs.php)|
+|6.|7.4V Li-ion Battery - 1Nos|Lithium-ion ( Li-ion ) is a type of rechargeable battery in which lithium ions move from the negative electrode to the positive electrode during discharge, and reversely when charging. |[Li-ion battery](http://www.gebc-energy.com/en-US/News-151.html)|
+
+A pair of wheels,pair of wheels,3D Printed Body,nuts and bolts
+
+5.Make sure that the information you collect is recent enough.
+As per the survey, the information collected are of the year 2018-19.
+
+6.What direct solution are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+
+
+
+
+
+Materials Required:-
+1. Arduino UNO 
+
+2.Geared DC motors
+
+3.L298N Motor Driver Module
+
+4.|MPU6050 Gryo Sensor
+
+5.7.4V Li-ion Battery
+
+6.pair of wheels
+
+7.3D Printed Body
+
+8.nuts and bolts
