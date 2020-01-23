@@ -38,6 +38,7 @@ A two wheel self-balancing robot is an important kind of mobile robots. Balancin
 
 [DIY self balancing robot 2](https://www.instructables.com/id/Arduino-Self-Balancing-Robot-1/)
 
+### What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
 MATERIALS REQUIRED
 * Arduino UNO - 1Nos
