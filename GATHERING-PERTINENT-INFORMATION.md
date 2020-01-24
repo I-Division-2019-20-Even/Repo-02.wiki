@@ -60,7 +60,7 @@ A pair of wheels,pair of wheels,3D Printed Body,nuts and bolts
 5.Make sure that the information you collect is recent enough.
 As per the survey, the information collected are of the year 2018-19.
 
-6.What direct solution are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+### Direct Solution
 
 Hoverboards are built in such a way that each of the wheels has its own Gyroscope, Tilt and speed sensor. They are generally placed below the frame where rider places the feet. Once the rider places the feet on the board, Gyroscope provides data to the logic board when the rider tilts ahead or backward. When the rider is not tilting, the IR sensor, which is positioned below the Foot placement, gives data to the logic board to not move and not run the motor. This how they sense the pressure on the foot pads and move these self-balancing scooters accordingly.
 
