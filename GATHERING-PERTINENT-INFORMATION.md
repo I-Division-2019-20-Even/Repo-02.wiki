@@ -43,6 +43,23 @@ The reason behind to build ths Self-Balancing Bot is because it is fast, accurat
 
 ![components](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSBKYU9gxnqf2qrssDo5xuYj-7Xel_ocN60SI6qNaj06Zz5TYOK)
 
+Materials Required:-
+* Arduino UNO 
+
+* Geared DC motors
+
+* L298N Motor Driver Module
+
+* MPU6050 Gryo Sensor
+
+* 7.4V Li-ion Battery
+
+* Pair of wheels
+
+* 3D Printed Body
+
+* Nuts and bolts
+
 
 ###  Components and sub components
 
@@ -68,22 +85,6 @@ When tilted in a particular direction (ahead or backward, depending on the Hover
 
 [Hoverboard working](https://www.youtube.com/watch?v=XyhE3i__VVk)
 
-Materials Required:-
-1. Arduino UNO 
-
-2.Geared DC motors
-
-3.L298N Motor Driver Module
-
-4.|MPU6050 Gryo Sensor
-
-5.7.4V Li-ion Battery
-
-6.pair of wheels
-
-7.3D Printed Body
-
-8.nuts and bolts
 ### 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 [self balancing robot](https://www.amazon.in/dp/B07MXZYWVP/ref=cm_sw_r_cp_apa_i_Y8BkEbBZCZMQP)
 ![model of self balancing robot](https://images-na.ssl-images-amazon.com/images/I/71NWRXppFGL._SL1000_.jpg)
