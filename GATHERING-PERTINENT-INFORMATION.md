@@ -44,7 +44,7 @@ The reason behind to build ths Self-Balancing Bot is because it is fast, accurat
 ![components](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSBKYU9gxnqf2qrssDo5xuYj-7Xel_ocN60SI6qNaj06Zz5TYOK)
 
 
-###  4.What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
+###  Components and sub components
 
 SL no|Components/parts used|Mechanism/principle identified|links
 |------|-----------------|-----------------------------|------------------------------------------------|
@@ -62,9 +62,11 @@ As per the survey, the information collected are of the year 2018-19.
 
 6.What direct solution are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
+Hoverboards are built in such a way that each of the wheels has its own Gyroscope, Tilt and speed sensor. They are generally placed below the frame where rider places the feet. Once the rider places the feet on the board, Gyroscope provides data to the logic board when the rider tilts ahead or backward. When the rider is not tilting, the IR sensor, which is positioned below the Foot placement, gives data to the logic board to not move and not run the motor. This how they sense the pressure on the foot pads and move these self-balancing scooters accordingly.
 
+When tilted in a particular direction (ahead or backward, depending on the Hover board) to a defined angle, the data from gyroscope is relayed to logic board to run the motor which allows wheels to rotate and the rider moves ahead. More tilt will give you more speed.
 
-
+[Hoverboard working](https://www.youtube.com/watch?v=XyhE3i__VVk)
 
 Materials Required:-
 1. Arduino UNO 
@@ -109,3 +111,15 @@ Online market places:
 6. Electrobot 2-Wheel Self-Balancing Upright Car Robot Kit for Arduino UNO R3, MPU6050 Accelerometer Gyroscope Sensor + TB6612 Motor Driver with Example code & PDF Tutorial CD https://www.amazon.in/dp/B07MXZYWVP/ref=cm_sw_r_cp_apa_i_Y8BkEbBZCZMQP
 
  7.https://dl.flipkart.com/dl/sainsmart-instabots-srat-2-wheel-self-balancing-upright-rover-car-robot-kit-v2-compatible-arduino-joystick/p/itmepybebakxrfvs?pid=ETYEPYBECBJC9KWX&cmpid=product.share.pp
+
+### Cost Estimaton
+Sl.No| Parts | Cost(in Rs.)
+|----|-----------------|-------|
+|1.| Arduino UNO | 350 |
+|2.| Geared DC Motor| 300 |
+|3.| L298N motor driver module| 220 |
+|4.| MPU6050 Gyro sensor| 300 |
+|5.| HC-05 Bluetooth Module| 230 |
+|6.| 7.4 Lithium Ion battery| 390 |
+|7.| Other Components| 250 |
+|8.| Total | 2040 |
