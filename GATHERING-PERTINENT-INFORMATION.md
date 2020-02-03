@@ -107,11 +107,11 @@ Online market places:
 
 4.Robokart
 
-5. ThinkRobotics India 
+5.ThinkRobotics India 
 
-6. Electrobot 2-Wheel Self-Balancing Upright Car Robot Kit for Arduino UNO R3, MPU6050 Accelerometer Gyroscope Sensor + TB6612 Motor Driver with Example code & PDF Tutorial CD https://www.amazon.in/dp/B07MXZYWVP/ref=cm_sw_r_cp_apa_i_Y8BkEbBZCZMQP
+6.Electrobot 2-Wheel Self-Balancing Upright Car Robot Kit for Arduino UNO R3, MPU6050 Accelerometer Gyroscope Sensor + TB6612 Motor Driver with Example code & PDF Tutorial CD https://www.amazon.in/dp/B07MXZYWVP/ref=cm_sw_r_cp_apa_i_Y8BkEbBZCZMQP
 
- 7.https://dl.flipkart.com/dl/sainsmart-instabots-srat-2-wheel-self-balancing-upright-rover-car-robot-kit-v2-compatible-arduino-joystick/p/itmepybebakxrfvs?pid=ETYEPYBECBJC9KWX&cmpid=product.share.pp
+7.2-Wheel Self-Balancing Upright Rover Car Robot Kit V2, Compatible With Arduino, Joystic2-Wheel Self-Balancing Upright Rover Car Robot Kit V2, Compatible With Arduino, Joystick https://dl.flipkart.com/dl/sainsmart-instabots-srat-2-wheel-self-balancing-upright-rover-car-robot-kit-v2-compatible-arduino-joystick/p/itmepybebakxrfvs?pid=ETYEPYBECBJC9KWX&cmpid=product.share.pp
 
 ### Cost Estimaton
 Sl.No| Parts | Cost(in Rs.)
