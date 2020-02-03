@@ -6,13 +6,11 @@ Sl No.|Question|Answer|Objective/Function/Constraint
 |----|----------------------------------|-----------------------------------------------------|----------------------|
 |1.|On what surface should it be able to balance itself?|On smooth, rough and bumpy surfaces|Objective
 |2.|Should the machine be automatic or manual?|The Machine should be semi-automatic|Objective 
-|3.|How much amount of weight should it be able to balance?|At least half its own weight|Constraint
-|4.|Who all should be able to access the bot?|All the members of the team and the guide|Objective
-|5.|Should it be able to detect and avoid obstacles?|Yes it should be able to do so|Objective
-|6.|Should it be able to carry anything kept on it?|Yes it should be able to do so|Function
-|7.|Should it be able to balance itself when the surface is inclined?|Yes it should be able to do so|Function
-|8.|How tall should it be?|It should be less than a foot tall|Constraint
-|9.|How much should it cost?|It should cost below Rs.4000|Constraint
+|3.|How much amount of weight should it be able to balance?|100 to 200 grams. |Constraint
+|4.|Who all should be able to access the bot?|Users of all age groups. |Objective
+|5.|What other features should be exhibited by the robot? |It should be able to detect obstacles, balance on inclined surfaces and balance the objects kept on it. |Function 
+|6.|How much should be the width and height of the machine?|It should be less than a foot tall|Constraint
+|7.|How much should it cost?|It should cost below Rs.4000|Constraint
 
 # 1.2 Basic survey and requirements
 Observation from surveys|Requirements
@@ -27,7 +25,7 @@ Sl. No|Objectives
 |----|--------------------------------------------------------------------------------------------------|
 |1.|It should be able to balance itself on smooth, rough and bumpy surfaces|
 |2.|The Machine should be semi-automatic|
-|3.|All the members of the team and the guide should be able to access it|
+|3.|All the users regardless of their age should be able to access it|
 |4.|It should be able to detect and avoid obstacles|
 
 # 1.4 Identifying Constraints
