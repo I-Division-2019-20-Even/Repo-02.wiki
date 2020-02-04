@@ -16,8 +16,8 @@ sl.nl|Objectives|Weightage
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 |----------------|-------|--------|--------|--------|---------|
-|Balancing the robot|
-|Portability|
-|Display|
-|Cost|
-|Use of Standard parts|
+|Balancing the robot|9|+|
+|Portability|5|0|
+|Display|7|+|
+|Cost|6|-|
+|Use of Standard parts|6|+|
