@@ -1,4 +1,4 @@
-
+![design 1](https://user-images.githubusercontent.com/60034283/73744587-16f42200-4777-11ea-85e8-00c33fd1711d.jpg)
 Functions
 1. Balancing the robot
 2. Portability
