@@ -9,7 +9,7 @@ Sl No.|Question|Answer|Objective/Function/Constraint
 |3.|How much amount of weight should it be able to balance?|100 to 200 grams. |Constraint
 |4.|Who all should be able to access the bot?|Users of all age groups. |Objective
 |5.|What other features should be exhibited by the robot? |It should be able to detect obstacles, balance on inclined surfaces and balance the objects kept on it. |Function 
-|6.|How much should be the width and height of the machine?|It should be less than a foot tall|Constraint
+|6.|How much should be the width and height of the machine?|It should be less than a foot tall and wide|Constraint
 |7.|How much should it cost?|It should cost below Rs.4000|Constraint
 
 # 1.2 Basic survey and requirements
@@ -31,8 +31,8 @@ Sl. No|Objectives
 # 1.4 Identifying Constraints
 Sl. No|Constraints
 |----|--------------------------------------------------------------------------------------------------|
-|1.|It should be able to balance at least half its own weight|
-|2.|It should be less than a foot tall|
+|1.|It should be able to balance 100 to 200 grams of weight kept on it|
+|2.|It should be less than a foot tall and wide|
 |3.|It should cost below Rs.4000|
 
 # 1.5 Identifying Functions
@@ -42,6 +42,6 @@ Sl. No|Functions
 |2.|It should be able to balance itself when the surface is inclined|
 
 # Problem definition
-Design a self balancing robot,which is able to balance objects kept on it.It should be portable and able to balance on inclined surfaces and also on rough,smooth or bumpy surfaces.Machine should balance at least half its own weight,should not be less than a foot tall.The budget to build should not exceed Rs.4000.The machine should detect the obstacles and avoid them. 
+Design a self balancing robot, which is able to balance objects kept on it. It should be portable and able to balance itself on inclined surfaces and also on rough, smooth or bumpy surfaces. Machine should balance 100 to 200 grams, should not be less than a foot tall and .The budget to build should not exceed Rs.4000. The machine should detect the obstacles and avoid them.  
 
 
