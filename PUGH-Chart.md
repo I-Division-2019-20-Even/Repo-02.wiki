@@ -26,4 +26,11 @@ Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 |Use of Standard parts|6|+||Datum|
 |+ Score||3||0|
 |- Score||1||0|
-|Total||2||0|
+|Total||-1||0|
+
+The best concept selected is design idea______
+
+Justification
+
+Design no 1|objective|score given|Justification
+|-------|----------------|--------------------|----------------------------------------------------------------------|
