@@ -1,6 +1,6 @@
  design 1|design 2|design 3|design 4            
 |-----------|-------------------------------|------------------------|------------------------------|
-|![design 1](https://user-images.githubusercontent.com/60034283/73744587-16f42200-4777-11ea-85e8-00c33fd1711d.jpg)|![design 2](![IMG-20200204-WA0003 814](https://user-images.githubusercontent.com/60034283/73767239-32722380-479d-11ea-914d-11affda80e9d.jpg)design2)|
+|![design 1](https://user-images.githubusercontent.com/60034283/73744587-16f42200-4777-11ea-85e8-00c33fd1711d.jpg)|[design 2](![IMG-20200204-WA0003 814](https://user-images.githubusercontent.com/60034283/73767239-32722380-479d-11ea-914d-11affda80e9d.jpg)|
 Functions
 1. Balancing the robot
 2. Portability
@@ -19,11 +19,11 @@ sl.nl|Objectives|Weightage
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 |----------------|-------|--------|--------|--------|---------|
-|Balancing the robot|9|+|Datum|
-|Portability|5|--|Datum|
-|Display|7|+|Datum|
-|Cost|6|-|Datum|
-|Use of Standard parts|6|+|Datum|
-|+ Score||3|0|
-|- Score||1|0|
-|Total||2|0|
+|Balancing the robot|9|+||Datum|
+|Portability|5|--||Datum|
+|Display|7|+||Datum|
+|Cost|6|-||Datum|
+|Use of Standard parts|6|+||Datum|
+|+ Score||3||0|
+|- Score||1||0|
+|Total||2||0|
