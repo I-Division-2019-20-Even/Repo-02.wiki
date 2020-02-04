@@ -32,5 +32,28 @@ The best concept selected is design idea 2.
 
 Justification
 
-Design no 1|objective|score given|Justification
+Design no 1|Objective|Score given|Justification
 |-------|----------------|--------------------|----------------------------------------------------------------------|
+||Balancing the robot|-|It is not much efficient in balancing itself or the things kept on it|
+||Portability|-|It is not easily portable due to its rectangular shape and relatively large size|
+||Display|++|Led Screen which displays user friendly messages is installed|
+||Cost|0|It costs almost the same as our datum idea. It is just as cost effective|
+||Use of standard parts|+|The parts used are easily available in the local markets|
+
+Design no 2|Objective|Score given|Justification
+|-------|----------------|--------------------|----------------------------------------------------------------------|
+||Balancing the robot|-|It is not efficient in balancing itself |
+||Portability|+|It is easily portable due to its rectangular shape and relatively smaller size|
+||Display|--|There's no proper display device used in this model|
+||Cost|+|It is more cost effective as the materials used are cheaper|
+||Use of standard parts|+|The parts used are easily available in the markets|
+
+Design no 4|Objective|Score given|Justification
+|-------|----------------|--------------------|----------------------------------------------------------------------|
+||Balancing the robot|-|It is not efficient in balancing itself due to unequal height and width ratio |
+||Portability|+|It is easily portable due to its small and compact size|
+||Display|-|Display used is small and not as versatile|
+||Cost|0|It is just as cost effective as the materials are almost the same ones|
+||Use of standard parts|+|The parts used are easily available in the markets|
+
+
