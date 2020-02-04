@@ -1,3 +1,4 @@
+
 Functions
 1. Balancing the robot
 2. Portability
@@ -16,8 +17,11 @@ sl.nl|Objectives|Weightage
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 |----------------|-------|--------|--------|--------|---------|
-|Balancing the robot|9|+|
-|Portability|5|0|
-|Display|7|+|
-|Cost|6|-|
-|Use of Standard parts|6|+|
+|Balancing the robot|9|+|Datum|
+|Portability|5|--|Datum|
+|Display|7|+|Datum|
+|Cost|6|-|Datum|
+|Use of Standard parts|6|+|Datum|
+|+ Score||3|0|
+|- Score||1|0|
+|Total||2|0|
