@@ -1,6 +1,6 @@
  design 1|design 2|design 3|design 4            
 |---|---------------------------------------------------------------|------------------------|------------------------------|
-|![design 1](https://user-images.githubusercontent.com/60034283/73744587-16f42200-4777-11ea-85e8-00c33fd1711d.jpg)|[design 2](![IMG-20200204-WA0003 814](https://user-images.githubusercontent.com/60034283/73767239-32722380-479d-11ea-914d-11affda80e9d.jpg)|
+|![design 1](https://user-images.githubusercontent.com/60034283/73744587-16f42200-4777-11ea-85e8-00c33fd1711d.jpg)|[design 2](![IMG-20200204-WA0003 814](https://user-images.githubusercontent.com/60034283/73767239-32722380-479d-11ea-914d-11affda80e9d.jpg)|https://user-images.githubusercontent.com/60034283/73773138-a0234d00-47a7-11ea-9f6c-a5e107b05703.png|
 Functions
 1. Balancing the robot
 2. Portability
