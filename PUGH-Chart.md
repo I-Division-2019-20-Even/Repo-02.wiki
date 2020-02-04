@@ -19,16 +19,16 @@ sl.nl|Objectives|Weightage
 # PUGH Chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4
 |----------------|-------|--------|--------|--------|---------|
-|Balancing the robot|9|+||Datum|
-|Portability|5|--||Datum|
-|Display|7|+||Datum|
-|Cost|6|-||Datum|
-|Use of Standard parts|6|+||Datum|
-|+ Score||3||0|
-|- Score||1||0|
-|Total||-1||0|
+|Balancing the robot|9|-|-|Datum|-|
+|Portability|5|-|+|Datum|+|
+|Display|7|--|++|Datum|-|
+|Cost|6|+|0|Datum|0|
+|Use of Standard parts|6|+|+|Datum|+|
+|+ Score|12|25|0|11|
+|- Score|28|9|0|11|
+|Total|-16|16|0|0|
 
-The best concept selected is design idea______
+The best concept selected is design idea 2.
 
 Justification
 
