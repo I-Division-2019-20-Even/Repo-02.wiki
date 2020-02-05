@@ -6,10 +6,9 @@ sl.no|Functions
 |2.|Balance on inclined surfaces|
 |3.|Sense the obstacles and stop itself|
 |4.|Move in all directions|
-|5.|Indicate the speed of the robot|
-|6.|Controlling the speed of robot|
-|7.|Indicate the on/off state of the robot|
-|8.|Able to move on humps |
+|5.|Controlling the speed of robot|
+|6.|Indicate the on/off state of the robot|
+|7.|Able to move on humps |
 ### 2.2 Function tree
                                           Self balancing robot
 
@@ -20,8 +19,7 @@ sl.no|Functions
 * Balance on all type of surfaces
 
  Display  
- * Display the speed of robot
- * Display the weight of object kept on it
+ * Display the distance of obstacle.
 
  Indications
 *  Sense the obstacle
