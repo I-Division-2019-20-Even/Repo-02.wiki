@@ -10,5 +10,6 @@ Sl. No.|Part Name|Material with which the part is made up of|Secifications of th
 |3.|Micro controller|Arduino Mega 2560|AT2560|1||
 |4.|Gyrosensor and accelerometer module||GY521|1||
 |5.|Breadboard||GY12|1||
+|6.|Stepper motor||Nema 17 2phase, 4wire stepper motor|2||
 
 
