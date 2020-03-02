@@ -3,4 +3,10 @@
 ![circuit diagram](https://user-images.githubusercontent.com/60070453/75670452-c8b53e80-5ca2-11ea-8663-8f10e049fa17.png)
 ## Flow chart
 ## Bill of materials 
-
+Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication process if needed
+|----|----------------|-----------------------|---------------------------------|------------|-----------------------------|
+|1.|Containers|Acrylic sheet|Tough, high strength|3|Cutting and Bending, Laser cutting|
+|2.|Micro controller|Arduino Mega 2560|AT2560|1||
+|3.|Breadboard||GY12|1||
+|4.|Ultrasonic sensor module||HC-SR04|1||
+|5.|Character Display module LCD||2x16 STN Yel Grn Transflective 8-Bit Parallel|1||
