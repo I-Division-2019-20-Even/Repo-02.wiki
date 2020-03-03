@@ -6,4 +6,6 @@ balancing robot
 
 ### bill of materials
 
-Sl.no|
+Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication|process if needed
+|----|------------|--------------------------------|-----------------------------------------------|---------|----------------|--------------------|
+|
