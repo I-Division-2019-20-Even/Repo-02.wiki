@@ -1,6 +1,6 @@
 # Subsystem 1: Balancing and Movement
 ## Circuit Diagram
-![chrome_e1GYI2A9LV](https://user-images.githubusercontent.com/60070453/75667670-0fed0080-5c9e-11ea-81fa-8466056344dc.png)
+![chrome_ofyst9q2KD](https://user-images.githubusercontent.com/60070453/75790385-21630500-5d91-11ea-8d12-49153a1eba48.png)
 ## Flowcart
 ![Flow Chart](https://user-images.githubusercontent.com/60056967/75669145-868afd80-5ca0-11ea-95b4-e07a63608093.PNG)
 ## Bill of materials
