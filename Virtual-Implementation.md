@@ -1,4 +1,7 @@
 # Balancing Robot
+## 3D Model
+![WhatsApp Image 2020-03-03 at 22 12 19](https://user-images.githubusercontent.com/60070453/75798321-693b5980-5d9c-11ea-9b60-d48d69eec214.jpeg)
+
 
 ## Circuit Diagram
 
