@@ -25,16 +25,3 @@ Sl. No.|Part Name|Material with which the part is made up of|Secifications of th
 |11.|Character Display module LCD||2x16 STN Yel Grn Transflective 8-Bit Parallel|1||
 
 
-
-
-
-
-
-
-
-
-
-
-
-# 3D -Model
-
