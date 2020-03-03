@@ -2,6 +2,8 @@
 ## Circuit diagram:
 ![circuit diagram](https://user-images.githubusercontent.com/60070453/75670452-c8b53e80-5ca2-11ea-8663-8f10e049fa17.png)
 ## Flow chart
+
+![Flow Chart](https://user-images.githubusercontent.com/60056967/75669145-868afd80-5ca0-11ea-95b4-e07a63608093.PNG)
 ## Bill of materials 
 Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication process if needed
 |----|----------------|-----------------------|---------------------------------|------------|-----------------------------|
