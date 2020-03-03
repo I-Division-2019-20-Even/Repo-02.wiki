@@ -2,6 +2,8 @@
 ## Circuit Diagram
 ![chrome_ofyst9q2KD](https://user-images.githubusercontent.com/60070453/75790385-21630500-5d91-11ea-8d12-49153a1eba48.png)
 ## Flowcart
+## Model-1
+![model 1](https://user-images.githubusercontent.com/60034283/75798421-8f60f980-5d9c-11ea-85f0-0cf1a9e19dc3.png)
 
 ## Bill of materials
 Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication process if needed
