@@ -15,6 +15,11 @@ Sl. No.|Part Name|Material with which the part is made up of|Secifications of th
 |5.|Breadboard||GY12|1||
 |6.|Stepper motor||Nema 17 2phase, 4wire stepper motor|2||
 |7.|Stepper motor driver||A4988|2||
+|8.|Micro controller|Arduino Mega 2560|AT2560|1||
+|9.|Breadboard||GY12|1||
+|10.|Ultrasonic sensor module||HC-SR04|1||
+|11.|Character Display module LCD||2x16 STN Yel Grn Transflective 8-Bit Parallel|1||
+
 
 
 
