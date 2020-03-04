@@ -2,6 +2,8 @@
 ## Circuit Diagram
 ![chrome_ofyst9q2KD](https://user-images.githubusercontent.com/60070453/75790385-21630500-5d91-11ea-8d12-49153a1eba48.png)
 ## Flowcart
+![Annotation 2020-03-04 084234](https://user-images.githubusercontent.com/60034283/75841645-4046b300-5df4-11ea-8234-7d95fcb18e37.png)
+
 ## Model-1
 ![model 1](https://user-images.githubusercontent.com/60034283/75798421-8f60f980-5d9c-11ea-85f0-0cf1a9e19dc3.png)
 
