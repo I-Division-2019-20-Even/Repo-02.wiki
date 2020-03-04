@@ -14,4 +14,4 @@ Sl. No.|Part Name|Material with which the part is made up of|Secifications of th
 |2.|Micro controller|Arduino Mega 2560|AT2560|1||
 |3.|Breadboard||GY12|1||
 |4.|Ultrasonic sensor module||HC-SR04|1||
-|5.|Character Display module LCD||2x16 STN Yel Grn Transflective 8-Bit Parallel|1||
+|5.|Buzzer||AT-1224-TWT-5V-2-R Audio Indicator Transducer Electromagnetic 5Vp-p 40mA Pin 3Vp-p 1900Hz to 2900Hz Through Hole|1||
