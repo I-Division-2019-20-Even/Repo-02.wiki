@@ -5,7 +5,7 @@
 
 ## Circuit Diagram
 
-![circuit 3](https://user-images.githubusercontent.com/60070453/75790313-06909080-5d91-11ea-9ac7-9a0a79fa213e.png)# self 
+![chrome_pgLupRUWxF](https://user-images.githubusercontent.com/60070453/75848327-e51ebb80-5e07-11ea-8cb7-b988f091fa69.png)
 
 ## Flowchart
 ## Bill of materials
