@@ -10,7 +10,7 @@
 ## Flowchart
 ## Bill of materials
 
-Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication|process if needed
+Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication process if needed
 |----|------------|--------------------------------|-----------------------------------------------|---------|----------------|--------------------|
 |1.|Containers|Acrylic sheet|Tough, high strength|5|Cutting and Bending, Laser cutting|
 |2.|Wheels|Rubber and plastic|6X3cm|2||
