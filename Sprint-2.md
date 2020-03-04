@@ -2,7 +2,8 @@
 ## Model-2
 ![model 2](https://user-images.githubusercontent.com/60034283/75799384-08ad1c00-5d9e-11ea-9e6f-ba9f24df8d31.png)
 ## Circuit diagram:
-![circuit diagram](https://user-images.githubusercontent.com/60070453/75670452-c8b53e80-5ca2-11ea-8663-8f10e049fa17.png)
+![chrome_4QqRZchFp3](https://user-images.githubusercontent.com/60070453/75848491-637b5d80-5e08-11ea-8c18-c62f588a7e12.png)
+
 ## Flow chart
 
 ![Flow Chart](https://user-images.githubusercontent.com/60056967/75669145-868afd80-5ca0-11ea-95b4-e07a63608093.PNG)
