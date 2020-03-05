@@ -35,7 +35,6 @@ It measures gravitational acceleration, which can be obtained by using trigonome
 
 So, if we fuse, or combine the accelerometer and gyroscope data we can get very accurate information about the sensor orientation.
 
-{picture}
 
 By setting the FS_SEL value as shown above we can select the range which means the maximum range you can measure. In case 1 we can measure from -250deg/s to
 +250deg/s and from -2g to +2g.
