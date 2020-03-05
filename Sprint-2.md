@@ -1,6 +1,6 @@
 # Sub System 2: Sensing the obstacle and taking the action
 ## Model-2
-![model 2](https://user-images.githubusercontent.com/60034283/75799384-08ad1c00-5d9e-11ea-9e6f-ba9f24df8d31.png)
+![head](https://user-images.githubusercontent.com/60034283/75952554-15805b80-5ed5-11ea-9156-1508d9e14ede.png)
 ## Circuit diagram:
 ![chrome_4QqRZchFp3](https://user-images.githubusercontent.com/60070453/75848491-637b5d80-5e08-11ea-8c18-c62f588a7e12.png)
 
