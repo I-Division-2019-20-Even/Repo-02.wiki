@@ -47,16 +47,25 @@ Same method can be applied to the accelerometer.Here Sensitivity Scale Factor be
  The code to configure register (1B and 1C) is shown below.
 By dividing these raw values from Sensitivity Scale Factor (131) we can obtain angular velocity with respect to each axis.
 
-##Motor sizing
+## Motor sizing
+
 radius of wheel=3cm
+
 weight of wheel and motor=1.5kg
+
 Torque=F*r
+
       =4.5kg-cm
 
 Safe Torque=torque*factor of safety
+
            =4.5*1.5
+
            =6.75
+
 Torque=6.75/2
+
       =3.37kg-cm
+
 Since the torque is 3.37kg-cm, we dont get 3.37kg-cm torque motor is unavailable in market.Thus we go for 2kg-cm torque motor which gives the equivalent torque as 3.37kg-cm. 
  
