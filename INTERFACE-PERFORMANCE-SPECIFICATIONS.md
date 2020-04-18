@@ -8,18 +8,18 @@
   |Material interaction|√|-|
   |Data interaction|√|√|
   |Spatial interaction|√|-|
+  
+  Obstacle detection and taking action| Balancing|  Movement|
+  |---------------|----------|---------------|
+  |Material interaction|-|√|
+  |Data interaction|√|√|
+  |Spatial interaction||
 
   Movement | Balancing | Obstacle detection and taking action
   |---------------|----------|---------------|
-  |Material interaction|√|-|
+  |Material interaction|√|√|
   |Data interaction|√|√|
   |Spatial interaction|√|-|
-  
-   Obstacle detection and taking action|Balancing  movement
-  |---------------|---------------|
-  |Material interaction|√|
-  |Data interaction|√|
-  |Spatial interaction|√|
 
 Balancing | Movement|Obstacle detection and taking action
   |--------|-------|---|
