@@ -69,4 +69,5 @@ Torque=6.75/2
 
 Since the torque is 3.37kg-cm, we dont get 3.37kg-cm torque motor is unavailable in market.Thus we go for 2kg-cm torque motor which gives the equivalent torque as 3.37kg-cm. 
  
+# 3D-Models
 [zip folder](https://github.com/I-Division-2019-20-Even/Repo-02.git)
