@@ -24,7 +24,7 @@ Balancing and movement|Obstacle detection and taking action
    |---------------|---|
   |Material interaction|Specificatons: 1. The obstacle should be 1m far from machine 2. The machine should stop when an obstacle is detected
   |Data interaction|Sense the obstacle detection (digital)|
-  |Spatial interaction|6 degrees of freedom (1 is linear motion and the other is a rotation motion of the machine)|
+  |Spatial interaction|2 degrees of freedom (1 is linear motion and the other is a rotation motion of the machine)|
 
 
 
