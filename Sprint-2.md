@@ -6,7 +6,7 @@
 
 ## Flow chart
 
-![Flow Chart](https://user-images.githubusercontent.com/60056967/75669145-868afd80-5ca0-11ea-95b4-e07a63608093.PNG)
+![chrome_7rFerIoDKX](https://user-images.githubusercontent.com/60070453/82468977-0cb92200-9ae1-11ea-8ce1-a054d0c30f5f.png)
 
 ## Bill of materials 
 Sl. No.|Part Name|Material with which the part is made up of|Secifications of the part|Quantity required|Fabrication process if needed
