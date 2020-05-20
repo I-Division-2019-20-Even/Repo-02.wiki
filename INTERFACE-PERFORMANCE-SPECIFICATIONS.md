@@ -35,7 +35,7 @@ Balancing | Movement|Obstacle detection and taking action
 
 Movement|Balancing| Obstacle detection and taking action
    |--------|-------|---|
-  |Material interaction|Specificatons:<br/>Balancing and movement takes place with the help of wheels. |Specificatons:<br/>1.The ultrasonic sensor is placed at the base.<br/> 2. The buzzer is placed at the top of the machine.|
+  |Material interaction|Specificatons:<br/>Balancing and movement takes place with the help of wheels. |Specificatons:<br/>1.The ultrasonic sensor is placed at the top.<br/> 2. The buzzer is placed at the top of the machine.|
   |Data interaction|Moving forward and backward| When obstacle is detected 1m far from machine to <br/>1.The arduino <br/>2.The buzzer(digital) |
   |Spatial interaction|2 degrees of freedom (1 is linear motion and the other is a rotation motion of the machine)| |
 
